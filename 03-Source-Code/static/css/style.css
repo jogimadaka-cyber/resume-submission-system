@@ -1,0 +1,7 @@
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  border-radius: 0.65rem;
+}
