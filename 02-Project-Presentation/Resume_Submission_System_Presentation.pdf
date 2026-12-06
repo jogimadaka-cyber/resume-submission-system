@@ -1,0 +1,509 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+7 0 obj
+<< /Type /Pages /Kids [9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R] /Count 12 >>
+endobj
+8 0 obj
+<< /Length 1488 >>
+stream
+0.080 0.170 0.420 rg
+0.00 0.00 792.00 445.50 re f
+0.650 0.800 1.000 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 405.00 Tm (Resume Submission System -- Software Engineering PBL) Tj ET
+0.650 0.800 1.000 rg
+BT /F4 10.0 Tf 1 0 0 1 686.00 405.00 Tm (Slide 1 / 12) Tj ET
+1.20 w 0.250 0.450 0.850 RG
+46.00 395.00 m 746.00 395.00 l S
+1.000 1.000 1.000 rg
+BT /F4 28.0 Tf 1 0 0 1 46.00 340.00 Tm (Resume Submission System) Tj ET
+0.750 0.870 1.000 rg
+BT /F4 15.0 Tf 1 0 0 1 46.00 308.00 Tm (Software Engineering -- Project-Based Learning \(PBL\)) Tj ET
+0.900 0.940 1.000 rg
+BT /F3 12.0 Tf 1 0 0 1 46.00 262.00 Tm (Department of Computer Science & Engineering \(VVITU\)) Tj ET
+0.900 0.940 1.000 rg
+BT /F3 12.0 Tf 1 0 0 1 46.00 238.00 Tm (II B.Tech I Semester -- CSE \(Cyber Security, IoT including Blockchain\)) Tj ET
+0.900 0.940 1.000 rg
+BT /F3 12.0 Tf 1 0 0 1 46.00 214.00 Tm (Team: K. Mukesh Reddy \(2025DICBT10107\), M. Cephas Paul \(2025DICBT10143\),) Tj ET
+0.900 0.940 1.000 rg
+BT /F3 12.0 Tf 1 0 0 1 46.00 190.00 Tm (      M. Jogiswar \(2025DICBT10127\), K. D. Sravanesh Nayak \(2025DICBT10101\),) Tj ET
+0.900 0.940 1.000 rg
+BT /F3 12.0 Tf 1 0 0 1 46.00 166.00 Tm (      N. Mukesh Sai \(2025DICBT10150\)) Tj ET
+0.900 0.940 1.000 rg
+BT /F3 12.0 Tf 1 0 0 1 46.00 142.00 Tm (Guide: Mr. B. Avinash, M.Tech \(Ph.D\), Assistant Professor | 2026-27) Tj ET
+0.700 0.820 1.000 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 1509 >>
+stream
+0.970 0.980 1.000 rg
+0.00 0.00 792.00 445.50 re f
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 412.00 Tm (Resume Submission System -- SE PBL) Tj ET
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 686.00 412.00 Tm (Slide 2 / 12) Tj ET
+1.00 w 0.800 0.840 0.900 RG
+46.00 402.00 m 746.00 402.00 l S
+0.120 0.230 0.540 rg
+BT /F4 22.0 Tf 1 0 0 1 46.00 366.00 Tm (1. Problem Statement & Motivation) Tj ET
+2.00 w 0.150 0.390 0.920 RG
+46.00 354.00 m 746.00 354.00 l S
+0.320 0.380 0.460 rg
+BT /F4 13.0 Tf 1 0 0 1 46.00 330.00 Tm (Why Replace Manual Resume Handling?) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 288.00 Tm (* Traditional process relies on emails, printed copies, and manual spreadsheets.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 258.00 Tm (* Key Pain Points: Lost applications, duplicate entries, delayed screening.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 228.00 Tm (* No real-time status visibility for candidates after submitting resumes.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 198.00 Tm (* Manual skill matching is error-prone and slow for recruiters & HR teams.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 168.00 Tm (* Solution: Centralized web-based Resume Submission System with automated screening.) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+46.00 44.00 m 746.00 44.00 l S
+0.400 0.460 0.540 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 1593 >>
+stream
+0.970 0.980 1.000 rg
+0.00 0.00 792.00 445.50 re f
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 412.00 Tm (Resume Submission System -- SE PBL) Tj ET
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 686.00 412.00 Tm (Slide 3 / 12) Tj ET
+1.00 w 0.800 0.840 0.900 RG
+46.00 402.00 m 746.00 402.00 l S
+0.120 0.230 0.540 rg
+BT /F4 22.0 Tf 1 0 0 1 46.00 366.00 Tm (2. Stakeholders & System Objectives) Tj ET
+2.00 w 0.150 0.390 0.920 RG
+46.00 354.00 m 746.00 354.00 l S
+0.320 0.380 0.460 rg
+BT /F4 13.0 Tf 1 0 0 1 46.00 330.00 Tm (Communication & Planning Phase) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 288.00 Tm (* Stakeholders: Candidates, Recruiters / HR, Hiring Managers, Placement) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 268.00 Tm (Coordinators, Admins.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 238.00 Tm (* Automate resume submission, validation, and secure centralized storage.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 208.00 Tm (* Calculate candidate Skill Match Scores automatically against job requirements.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 178.00 Tm (* Provide transparent real-time application status tracking for candidates.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 148.00 Tm (* Generate structured recruitment and shortlisting reports with role-based security.) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+46.00 44.00 m 746.00 44.00 l S
+0.400 0.460 0.540 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 1516 >>
+stream
+0.970 0.980 1.000 rg
+0.00 0.00 792.00 445.50 re f
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 412.00 Tm (Resume Submission System -- SE PBL) Tj ET
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 686.00 412.00 Tm (Slide 4 / 12) Tj ET
+1.00 w 0.800 0.840 0.900 RG
+46.00 402.00 m 746.00 402.00 l S
+0.120 0.230 0.540 rg
+BT /F4 22.0 Tf 1 0 0 1 46.00 366.00 Tm (3. Stakeholder Requirements) Tj ET
+2.00 w 0.150 0.390 0.920 RG
+46.00 354.00 m 746.00 354.00 l S
+0.320 0.380 0.460 rg
+BT /F4 13.0 Tf 1 0 0 1 46.00 330.00 Tm (Role-Specific Capabilities) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 288.00 Tm (* Candidate: Register/login, browse jobs, upload/replace PDF or DOCX resume, track) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 268.00 Tm (status.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 238.00 Tm (* Recruiter: Login, view/download resumes, filter by skills, shortlist, generate) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 218.00 Tm (reports.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 188.00 Tm (* Hiring Manager: Review shortlisted candidates, approve or reject applications.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 158.00 Tm (* Administrator: Manage users, job postings, departments, file rules, and backups.) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+46.00 44.00 m 746.00 44.00 l S
+0.400 0.460 0.540 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 1569 >>
+stream
+0.970 0.980 1.000 rg
+0.00 0.00 792.00 445.50 re f
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 412.00 Tm (Resume Submission System -- SE PBL) Tj ET
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 686.00 412.00 Tm (Slide 5 / 12) Tj ET
+1.00 w 0.800 0.840 0.900 RG
+46.00 402.00 m 746.00 402.00 l S
+0.120 0.230 0.540 rg
+BT /F4 22.0 Tf 1 0 0 1 46.00 366.00 Tm (4. Proposed Workflow) Tj ET
+2.00 w 0.150 0.390 0.920 RG
+46.00 354.00 m 746.00 354.00 l S
+0.320 0.380 0.460 rg
+BT /F4 13.0 Tf 1 0 0 1 46.00 330.00 Tm (End-to-End Digital Submission Pipeline) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 288.00 Tm (* Step 1: Candidate logs in and browses active job openings.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 258.00 Tm (* Step 2: Selects target job role, fills profile details, uploads PDF/DOCX resume.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 228.00 Tm (* Step 3: System validates file format/size, checks duplicates, stores in MySQL.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 198.00 Tm (* Step 4: Skill Match Engine computes Match Percentage automatically.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 168.00 Tm (* Step 5: Recruiter reviews, filters, shortlists & updates status -> Candidate views) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 148.00 Tm (live status.) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+46.00 44.00 m 746.00 44.00 l S
+0.400 0.460 0.540 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 1543 >>
+stream
+0.970 0.980 1.000 rg
+0.00 0.00 792.00 445.50 re f
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 412.00 Tm (Resume Submission System -- SE PBL) Tj ET
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 686.00 412.00 Tm (Slide 6 / 12) Tj ET
+1.00 w 0.800 0.840 0.900 RG
+46.00 402.00 m 746.00 402.00 l S
+0.120 0.230 0.540 rg
+BT /F4 22.0 Tf 1 0 0 1 46.00 366.00 Tm (5. Technology Stack & Project Scope) Tj ET
+2.00 w 0.150 0.390 0.920 RG
+46.00 354.00 m 746.00 354.00 l S
+0.320 0.380 0.460 rg
+BT /F4 13.0 Tf 1 0 0 1 46.00 330.00 Tm (Planning & Architecture Choices) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 288.00 Tm (* Frontend: HTML5, CSS3, JavaScript, Bootstrap 5 \(Responsive UI\).) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 258.00 Tm (* Backend: Python \(Flask / Django\) RESTful architecture.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 228.00 Tm (* Database: MySQL relational database with regular backup schedule.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 198.00 Tm (* Testing & Tools: VS Code, Selenium, Postman, Python unittest, Git & GitHub.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 168.00 Tm (* Scope Included: Auth, Job/User Management, Upload Validation, Match Score,) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 148.00 Tm (Reports.) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+46.00 44.00 m 746.00 44.00 l S
+0.400 0.460 0.540 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 1597 >>
+stream
+0.970 0.980 1.000 rg
+0.00 0.00 792.00 445.50 re f
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 412.00 Tm (Resume Submission System -- SE PBL) Tj ET
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 686.00 412.00 Tm (Slide 7 / 12) Tj ET
+1.00 w 0.800 0.840 0.900 RG
+46.00 402.00 m 746.00 402.00 l S
+0.120 0.230 0.540 rg
+BT /F4 22.0 Tf 1 0 0 1 46.00 366.00 Tm (6. Project Schedule & Risk Management) Tj ET
+2.00 w 0.150 0.390 0.920 RG
+46.00 354.00 m 746.00 354.00 l S
+0.320 0.380 0.460 rg
+BT /F4 13.0 Tf 1 0 0 1 46.00 330.00 Tm (8-Week Delivery Plan & Mitigations) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 288.00 Tm (* Schedule \(8 Weeks\): Communication \(1w\), Planning \(1w\), Modeling \(1w\),) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 258.00 Tm (*                     Construction \(3w\), Testing \(1w\), Deployment \(1w\).) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 228.00 Tm (* High Risks: File corruption/data loss -> File validation & regular DB backups.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 198.00 Tm (* High Risks: Unauthorized access -> Password hashing & role-based access control.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 168.00 Tm (* Medium Risks: Duplicate/invalid submissions -> Format checks & duplicate) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 148.00 Tm (detection.) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+46.00 44.00 m 746.00 44.00 l S
+0.400 0.460 0.540 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Length 1421 >>
+stream
+0.970 0.980 1.000 rg
+0.00 0.00 792.00 445.50 re f
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 412.00 Tm (Resume Submission System -- SE PBL) Tj ET
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 686.00 412.00 Tm (Slide 8 / 12) Tj ET
+1.00 w 0.800 0.840 0.900 RG
+46.00 402.00 m 746.00 402.00 l S
+0.120 0.230 0.540 rg
+BT /F4 22.0 Tf 1 0 0 1 46.00 366.00 Tm (7. System Modeling \(UML Use Case\)) Tj ET
+2.00 w 0.150 0.390 0.920 RG
+46.00 354.00 m 746.00 354.00 l S
+0.320 0.380 0.460 rg
+BT /F4 13.0 Tf 1 0 0 1 46.00 330.00 Tm (Actors & Core Use Cases) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 288.00 Tm (* Candidate -> Login, Update Profile, Upload Resume, Track Status.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 258.00 Tm (* Placement Coordinator -> Update Profile, Verify Eligibility, Generate Reports.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 228.00 Tm (* Recruiter -> Login, Post Job Opening, Filter Resumes, Shortlist Candidate.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 198.00 Tm (* Administrator -> Post Job Opening, Manage Users, Configure File Rules, System) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 178.00 Tm (Backup.) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+46.00 44.00 m 746.00 44.00 l S
+0.400 0.460 0.540 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 22 0 R >>
+endobj
+24 0 obj
+<< /Length 1528 >>
+stream
+0.970 0.980 1.000 rg
+0.00 0.00 792.00 445.50 re f
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 412.00 Tm (Resume Submission System -- SE PBL) Tj ET
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 686.00 412.00 Tm (Slide 9 / 12) Tj ET
+1.00 w 0.800 0.840 0.900 RG
+46.00 402.00 m 746.00 402.00 l S
+0.120 0.230 0.540 rg
+BT /F4 22.0 Tf 1 0 0 1 46.00 366.00 Tm (8. System Modules & Match Score Formula) Tj ET
+2.00 w 0.150 0.390 0.920 RG
+46.00 354.00 m 746.00 354.00 l S
+0.320 0.380 0.460 rg
+BT /F4 13.0 Tf 1 0 0 1 46.00 330.00 Tm (Construction Phase Implementation) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 288.00 Tm (* 8 Core Modules: Auth, Candidate, Recruiter, Job Posting, Upload & Validation,) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 258.00 Tm (*                 Screening & Shortlisting, Skill Match Calculation, Report) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 238.00 Tm (Generation.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 208.00 Tm (* Formula: Match Percentage = \(Matched Skills / Total Required Skills\) x 100) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 178.00 Tm (* Example: Software Engineer \(10 required, 8 matched, 2 missing\) -> 80%) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 158.00 Tm (\(Shortlisted\).) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+46.00 44.00 m 746.00 44.00 l S
+0.400 0.460 0.540 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 1563 >>
+stream
+0.970 0.980 1.000 rg
+0.00 0.00 792.00 445.50 re f
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 412.00 Tm (Resume Submission System -- SE PBL) Tj ET
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 681.00 412.00 Tm (Slide 10 / 12) Tj ET
+1.00 w 0.800 0.840 0.900 RG
+46.00 402.00 m 746.00 402.00 l S
+0.120 0.230 0.540 rg
+BT /F4 22.0 Tf 1 0 0 1 46.00 366.00 Tm (9. REST APIs Developed) Tj ET
+2.00 w 0.150 0.390 0.920 RG
+46.00 354.00 m 746.00 354.00 l S
+0.320 0.380 0.460 rg
+BT /F4 13.0 Tf 1 0 0 1 46.00 330.00 Tm (Backend API Endpoints \(04-APIs\)) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 288.00 Tm (* POST /api/auth/register & POST /api/auth/login -- User registration & auth.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 258.00 Tm (* GET, POST /api/jobs -- Browse and create job openings.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 228.00 Tm (* POST /api/resumes/upload -- Validate PDF/DOCX & detect duplicate submissions.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 198.00 Tm (* POST /api/resumes/match-score -- Compute skill match percentage & missing skills.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 168.00 Tm (* PATCH /api/applications/<id>/status & GET /api/reports/recruitment -- Status &) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 148.00 Tm (reports.) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+46.00 44.00 m 746.00 44.00 l S
+0.400 0.460 0.540 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 26 0 R >>
+endobj
+28 0 obj
+<< /Length 1500 >>
+stream
+0.970 0.980 1.000 rg
+0.00 0.00 792.00 445.50 re f
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 412.00 Tm (Resume Submission System -- SE PBL) Tj ET
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 681.00 412.00 Tm (Slide 11 / 12) Tj ET
+1.00 w 0.800 0.840 0.900 RG
+46.00 402.00 m 746.00 402.00 l S
+0.120 0.230 0.540 rg
+BT /F4 22.0 Tf 1 0 0 1 46.00 366.00 Tm (10. Testing & Verification \(TC01-TC10\)) Tj ET
+2.00 w 0.150 0.390 0.920 RG
+46.00 354.00 m 746.00 354.00 l S
+0.320 0.380 0.460 rg
+BT /F4 13.0 Tf 1 0 0 1 46.00 330.00 Tm (Functional & Security Test Coverage) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 288.00 Tm (* TC01-TC03: Valid login, invalid password rejection, candidate registration.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 258.00 Tm (* TC04-TC06: Job opening display, valid PDF/DOCX resume upload & update.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 228.00 Tm (* TC07-TC08: Accurate Skill Match Score calculation & recruitment report generation.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 198.00 Tm (* TC09-TC10: Candidate status tracking & unauthorized access denial \(RBAC\).) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 168.00 Tm (* Automated via Python unittest suite & Postman collection.) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+46.00 44.00 m 746.00 44.00 l S
+0.400 0.460 0.540 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 28 0 R >>
+endobj
+30 0 obj
+<< /Length 1474 >>
+stream
+0.970 0.980 1.000 rg
+0.00 0.00 792.00 445.50 re f
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 46.00 412.00 Tm (Resume Submission System -- SE PBL) Tj ET
+0.300 0.360 0.450 rg
+BT /F4 10.0 Tf 1 0 0 1 681.00 412.00 Tm (Slide 12 / 12) Tj ET
+1.00 w 0.800 0.840 0.900 RG
+46.00 402.00 m 746.00 402.00 l S
+0.120 0.230 0.540 rg
+BT /F4 22.0 Tf 1 0 0 1 46.00 366.00 Tm (11. Deployment & Conclusion) Tj ET
+2.00 w 0.150 0.390 0.920 RG
+46.00 354.00 m 746.00 354.00 l S
+0.320 0.380 0.460 rg
+BT /F4 13.0 Tf 1 0 0 1 46.00 330.00 Tm (Production Rollout & Future Scope) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 288.00 Tm (* Deployment: Production MySQL DB, WSGI/HTTPS server, Admin setup, UAT, Backups.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 258.00 Tm (* Outcome: Eliminates paper/email bottlenecks and speeds up candidate shortlisting.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 228.00 Tm (* Future Enhancements: Automated video interviews, background verification,) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 198.00 Tm (*                      payroll/onboarding integration, third-party job board sync.) Tj ET
+0.060 0.090 0.160 rg
+BT /F3 13.0 Tf 1 0 0 1 54.00 168.00 Tm (* Thank You! -- Questions & Discussion) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+46.00 44.00 m 746.00 44.00 l S
+0.400 0.460 0.540 rg
+BT /F3 9.5 Tf 1 0 0 1 189.38 26.00 Tm (Department of CSE | Vasireddy Venkatadri International Technological University \(VVITU\)) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 792.00 445.50] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 30 0 R >>
+endobj
+32 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+xref
+0 33
+0000000000 65535 f 
+0000000009 00000 n 
+0000000081 00000 n 
+0000000152 00000 n 
+0000000222 00000 n 
+0000000297 00000 n 
+0000000365 00000 n 
+0000000438 00000 n 
+0000000573 00000 n 
+0000002113 00000 n 
+0000002295 00000 n 
+0000003857 00000 n 
+0000004041 00000 n 
+0000005687 00000 n 
+0000005871 00000 n 
+0000007440 00000 n 
+0000007624 00000 n 
+0000009246 00000 n 
+0000009430 00000 n 
+0000011026 00000 n 
+0000011210 00000 n 
+0000012860 00000 n 
+0000013044 00000 n 
+0000014518 00000 n 
+0000014702 00000 n 
+0000016283 00000 n 
+0000016467 00000 n 
+0000018083 00000 n 
+0000018267 00000 n 
+0000019820 00000 n 
+0000020004 00000 n 
+0000021531 00000 n 
+0000021715 00000 n 
+trailer
+<< /Size 33 /Root 32 0 R >>
+startxref
+21765
+%%EOF
