@@ -1,0 +1,1478 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+7 0 obj
+<< /Type /Pages /Kids [9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R] /Count 13 >>
+endobj
+8 0 obj
+<< /Length 2768 >>
+stream
+0.070 0.090 0.150 rg
+BT /F1 12.5 Tf 1 0 0 1 128.89 735.00 Tm (An Activity Based Learning Project Prototype Report on) Tj ET
+0.060 0.150 0.400 rg
+BT /F2 20.0 Tf 1 0 0 1 170.44 700.00 Tm (RESUME SUBMISSION SYSTEM) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 12.0 Tf 1 0 0 1 93.64 668.00 Tm (Submitted in partial fulfilment of the requirements for the award of) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 13.5 Tf 1 0 0 1 218.94 638.00 Tm (BACHELOR OF TECHNOLOGY) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 291.89 616.00 Tm (In) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 13.5 Tf 1 0 0 1 183.16 594.00 Tm (COMPUTER SCIENCE AND ENGINEERING) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 291.89 570.00 Tm (By) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 120.00 538.00 Tm (KONDA MUKESH REDDY) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 11.5 Tf 1 0 0 1 390.00 538.00 Tm (2025DICBT10107) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 120.00 518.00 Tm (MIRIYALA CEPHAS PAUL) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 11.5 Tf 1 0 0 1 390.00 518.00 Tm (2025DICBT10143) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 120.00 498.00 Tm (MADAKA JOGISWAR) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 11.5 Tf 1 0 0 1 390.00 498.00 Tm (2025DICBT10127) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 120.00 478.00 Tm (KETHAVATU DURGA SRAVANESH NAYAK) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 11.5 Tf 1 0 0 1 390.00 478.00 Tm (2025DICBT10101) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 120.00 458.00 Tm (NANDIPATI MUKESH SAI) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 11.5 Tf 1 0 0 1 390.00 458.00 Tm (2025DICBT10150) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 12.0 Tf 1 0 0 1 221.32 415.00 Tm (Under The Supervision of) Tj ET
+0.80 w 0.200 0.250 0.330 RG
+225.64 411.00 m 369.64 411.00 l S
+0.070 0.090 0.150 rg
+BT /F2 12.0 Tf 1 0 0 1 205.42 393.00 Tm (Mr. B. Avinash, M.Tech\(Ph.D\);) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 243.01 374.00 Tm (Assistant Professor) Tj ET
+0.930 0.950 0.970 rg
+1.50 w 0.250 0.300 0.380 RG
+222.64 290.00 150.00 56.00 re B
+0.120 0.160 0.250 rg
+BT /F4 20.0 Tf 1 0 0 1 271.14 320.00 Tm (VVITU) Tj ET
+0.300 0.350 0.450 rg
+BT /F3 10.0 Tf 1 0 0 1 272.64 300.00 Tm (UNIVERSITY) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 12.0 Tf 1 0 0 1 151.36 240.00 Tm (DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 12.5 Tf 1 0 0 1 185.01 206.00 Tm (VASIREDDY VENKATADRI INTERNATIONAL) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 12.5 Tf 1 0 0 1 218.14 188.00 Tm (TECHNOLOGICAL UNIVERSITY) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.0 Tf 1 0 0 1 172.29 168.00 Tm (NAMBUR \(V\), PEDAKAKANI \(M\), GUNTUR-522 508.) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.0 Tf 1 0 0 1 175.21 150.00 Tm (Tel no: 0863-2118036, url: www.vvitu.ac.in) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 276.31 130.00 Tm (2026-27) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 1920 >>
+stream
+0.930 0.950 0.970 rg
+1.50 w 0.250 0.300 0.380 RG
+232.64 695.00 130.00 52.00 re B
+0.120 0.160 0.250 rg
+BT /F4 18.0 Tf 1 0 0 1 278.56 723.00 Tm (VVIT) Tj ET
+0.070 0.090 0.150 rg
+BT /F3 9.5 Tf 1 0 0 1 273.89 704.00 Tm (UNIVERSITY) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 117.84 666.00 Tm (VASIREDDY VENKATADRI INTERNATIONAL TECHNOLOGICAL UNIVERSITY) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 12.5 Tf 1 0 0 1 151.89 636.00 Tm (Department of Computer Science & Engineering) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 16.0 Tf 1 0 0 1 251.00 586.00 Tm (CERTIFICATE) Tj ET
+1.20 w 0.200 0.250 0.330 RG
+239.64 581.00 m 355.64 581.00 l S
+0.070 0.090 0.150 rg
+BT /F1 12.0 Tf 1 0 0 1 78.00 528.00 Tm (This is to certify that the project report titled "RESUME SUBMISSION) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 12.0 Tf 1 0 0 1 78.00 506.00 Tm (SYSTEM" is being submitted by KONDA MUKESH REDDY, bearing Regd. No.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 12.0 Tf 1 0 0 1 78.00 484.00 Tm (2025DICBT10107, MIRIYALA CEPHAS PAUL, bearing Regd. No. 2025DICBT10143,) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 12.0 Tf 1 0 0 1 78.00 462.00 Tm (MADAKA JOGISWAR, bearing Regd. No. 2025DICBT10127, KETHAVATU DURGA) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 12.0 Tf 1 0 0 1 78.00 440.00 Tm (SRAVANESH NAYAK, bearing Regd. No. 2025DICBT10101, NANDIPATI MUKESH SAI,) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 12.0 Tf 1 0 0 1 78.00 418.00 Tm (bearing Regd. No. 2025DICBT10150 in II B. Tech I semester, CSE \(Cyber) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 12.0 Tf 1 0 0 1 78.00 396.00 Tm (Security, IOT including Blockchain\) is a record bonafide work carried out) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 12.0 Tf 1 0 0 1 78.00 374.00 Tm (by them.) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 365.00 290.00 Tm (Course Instructor) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 340.00 272.00 Tm (\(Software Engineering Laboratory\)) Tj ET
+1.20 w 0.200 0.250 0.330 RG
+78.00 170.00 m 517.00 170.00 l S
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 4322 >>
+stream
+0.070 0.090 0.150 rg
+BT /F2 15.0 Tf 1 0 0 1 234.04 755.00 Tm (CONTENTS OUTLINE) Tj ET
+1.10 w 0.200 0.250 0.330 RG
+219.64 750.00 m 375.64 750.00 l S
+0.070 0.090 0.150 rg
+BT /F2 12.0 Tf 1 0 0 1 85.00 718.00 Tm (Chapter) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 12.0 Tf 1 0 0 1 458.00 718.00 Tm (Page.No) Tj ET
+1.00 w 0.200 0.250 0.330 RG
+85.00 712.00 m 500.00 712.00 l S
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 85.00 690.00 Tm (1.  Communication) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 486.25 690.00 Tm (1) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 666.00 Tm (      1.1 Problem Statement) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 666.00 Tm (1) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 644.00 Tm (      1.2 Stakeholders) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 644.00 Tm (1) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 622.00 Tm (      1.3 Requirements Gathering) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 622.00 Tm (1) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 600.00 Tm (      1.4 Proposed Solution) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 600.00 Tm (2) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 578.00 Tm (      1.5 Communication Deliverables) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 578.00 Tm (2) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 85.00 556.00 Tm (2.  Planning) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 486.25 556.00 Tm (3) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 532.00 Tm (      2.1 Project Objectives) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 532.00 Tm (3) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 510.00 Tm (      2.2 Project Scope) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 510.00 Tm (3) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 488.00 Tm (      2.3 Technology Selection) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 488.00 Tm (4) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 466.00 Tm (      2.4 Project Schedule) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 466.00 Tm (4) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 444.00 Tm (      2.5 Risk Management) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 444.00 Tm (5) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 85.00 422.00 Tm (3.  Modeling) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 486.25 422.00 Tm (5) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 398.00 Tm (      3.1 Use Case Model) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 398.00 Tm (5) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 376.00 Tm (      Figure 3.1: UML Use Case Diagram) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 376.00 Tm (6) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 85.00 354.00 Tm (4.  Construction) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 486.25 354.00 Tm (7) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 330.00 Tm (      4.1 Development Modules) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 330.00 Tm (7) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 308.00 Tm (      4.2 Resume Submission Process) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 308.00 Tm (7) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 286.00 Tm (      4.3 Resume Match Score Calculation) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 286.00 Tm (8) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 85.00 264.00 Tm (5.  Testing) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 486.25 264.00 Tm (8) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 240.00 Tm (      5.1 Sample Test Cases) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 240.00 Tm (8) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 85.00 218.00 Tm (6.  Deployment) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 486.25 218.00 Tm (9) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 194.00 Tm (      6.1 Deployment Steps) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 486.25 194.00 Tm (9) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 85.00 172.00 Tm (      6.2 Final Outcome) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.5 Tf 1 0 0 1 480.50 172.00 Tm (10) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 3427 >>
+stream
+0.060 0.090 0.160 rg
+BT /F2 15.0 Tf 1 0 0 1 58.00 760.00 Tm (1. Communication) Tj ET
+1.40 w 0.120 0.160 0.240 RG
+58.00 755.00 m 537.00 755.00 l S
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 736.00 Tm (Communication is the first phase where the development team communicates with) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 720.00 Tm (stakeholders and understands their problems and requirements.) Tj ET
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 698.00 Tm (1.1 Problem Statement) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 680.00 Tm (In the traditional resume submission process, candidates submit resumes manually) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 664.00 Tm (through emails, printed copies, or spreadsheets. This process is time-consuming and) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 648.00 Tm (may result in lost applications, duplicate entries, delayed screening, and difficulty) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 632.00 Tm (in tracking application status.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 612.00 Tm (The proposed Resume Submission System will automate resume uploading, candidate) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 596.00 Tm (profiling, screening, status tracking, and reporting.) Tj ET
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 574.00 Tm (1.2 Stakeholders) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 556.00 Tm (* Job Applicants / Candidates) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 540.00 Tm (* Recruiters / HR Managers) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 524.00 Tm (* Hiring Managers) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 508.00 Tm (* Department Heads / Placement Coordinators) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 492.00 Tm (* System Administrator) Tj ET
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 470.00 Tm (1.3 Requirements Gathering) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.0 Tf 1 0 0 1 58.00 452.00 Tm (Candidate Requirements:) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 72.00 437.00 Tm (* Candidate registration and login) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 72.00 423.00 Tm (* View available job openings and submit application for a selected role) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 72.00 409.00 Tm (* Upload or replace resume \(PDF/DOCX\) and profile details) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 72.00 395.00 Tm (* Track application and screening status) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.0 Tf 1 0 0 1 58.00 377.00 Tm (Recruiter Requirements:) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 72.00 362.00 Tm (* Recruiter login, view and download submitted resumes) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 72.00 348.00 Tm (* Filter and shortlist candidates by skills; update status and generate reports) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.0 Tf 1 0 0 1 58.00 330.00 Tm (Administrator Requirements:) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 72.00 315.00 Tm (* Manage candidates, recruiters, job postings, departments, resume records, and reports) Tj ET
+0.80 w 0.750 0.780 0.820 RG
+58.00 48.00 m 537.00 48.00 l S
+0.350 0.400 0.460 rg
+BT /F1 9.5 Tf 1 0 0 1 58.00 34.00 Tm (Resume Submission System -- SE PBL Report) Tj ET
+0.200 0.250 0.350 rg
+BT /F2 9.5 Tf 1 0 0 1 508.50 34.00 Tm (Page 1) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 2955 >>
+stream
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 760.00 Tm (1.4 Proposed Solution) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 742.00 Tm (A web-based system will be developed to manage resume submissions digitally.) Tj ET
+0.950 0.970 1.000 rg
+1.00 w 0.250 0.350 0.600 RG
+180.00 692.00 235.00 24.00 re B
+0.080 0.140 0.300 rg
+BT /F4 10.5 Tf 1 0 0 1 272.60 700.00 Tm (Candidate) Tj ET
+0.150 0.350 0.850 rg
+BT /F4 11.0 Tf 1 0 0 1 294.72 680.00 Tm (v) Tj ET
+0.950 0.970 1.000 rg
+1.00 w 0.250 0.350 0.600 RG
+180.00 652.00 235.00 24.00 re B
+0.080 0.140 0.300 rg
+BT /F4 10.5 Tf 1 0 0 1 283.73 660.00 Tm (Login) Tj ET
+0.150 0.350 0.850 rg
+BT /F4 11.0 Tf 1 0 0 1 294.72 640.00 Tm (v) Tj ET
+0.950 0.970 1.000 rg
+1.00 w 0.250 0.350 0.600 RG
+180.00 612.00 235.00 24.00 re B
+0.080 0.140 0.300 rg
+BT /F4 10.5 Tf 1 0 0 1 247.55 620.00 Tm (Select Job Opening) Tj ET
+0.150 0.350 0.850 rg
+BT /F4 11.0 Tf 1 0 0 1 294.72 600.00 Tm (v) Tj ET
+0.950 0.970 1.000 rg
+1.00 w 0.250 0.350 0.600 RG
+180.00 572.00 235.00 24.00 re B
+0.080 0.140 0.300 rg
+BT /F4 10.5 Tf 1 0 0 1 233.64 580.00 Tm (Upload Resume & Details) Tj ET
+0.150 0.350 0.850 rg
+BT /F4 11.0 Tf 1 0 0 1 294.72 560.00 Tm (v) Tj ET
+0.950 0.970 1.000 rg
+1.00 w 0.250 0.350 0.600 RG
+180.00 532.00 235.00 24.00 re B
+0.080 0.140 0.300 rg
+BT /F4 10.5 Tf 1 0 0 1 247.55 540.00 Tm (Submit Application) Tj ET
+0.150 0.350 0.850 rg
+BT /F4 11.0 Tf 1 0 0 1 294.72 520.00 Tm (v) Tj ET
+0.950 0.970 1.000 rg
+1.00 w 0.250 0.350 0.600 RG
+180.00 492.00 235.00 24.00 re B
+0.080 0.140 0.300 rg
+BT /F4 10.5 Tf 1 0 0 1 230.86 500.00 Tm (Recruiter Reviews Resume) Tj ET
+0.150 0.350 0.850 rg
+BT /F4 11.0 Tf 1 0 0 1 294.72 480.00 Tm (v) Tj ET
+0.950 0.970 1.000 rg
+1.00 w 0.250 0.350 0.600 RG
+180.00 452.00 235.00 24.00 re B
+0.080 0.140 0.300 rg
+BT /F4 10.5 Tf 1 0 0 1 228.08 460.00 Tm (Update Status & Shortlist) Tj ET
+0.150 0.350 0.850 rg
+BT /F4 11.0 Tf 1 0 0 1 294.72 440.00 Tm (v) Tj ET
+0.950 0.970 1.000 rg
+1.00 w 0.250 0.350 0.600 RG
+180.00 412.00 235.00 24.00 re B
+0.080 0.140 0.300 rg
+BT /F4 10.5 Tf 1 0 0 1 236.42 420.00 Tm (Candidate Views Status) Tj ET
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 398.00 Tm (1.5 Communication Deliverables) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 380.00 Tm (* Problem Definition) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 364.00 Tm (* Stakeholder Identification) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 348.00 Tm (* Requirement List) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 332.00 Tm (* Initial Scope) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 316.00 Tm (* Feasibility Study) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 300.00 Tm (* Project Proposal) Tj ET
+0.80 w 0.750 0.780 0.820 RG
+58.00 48.00 m 537.00 48.00 l S
+0.350 0.400 0.460 rg
+BT /F1 9.5 Tf 1 0 0 1 58.00 34.00 Tm (Resume Submission System -- SE PBL Report) Tj ET
+0.200 0.250 0.350 rg
+BT /F2 9.5 Tf 1 0 0 1 508.50 34.00 Tm (Page 2) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 2743 >>
+stream
+0.060 0.090 0.160 rg
+BT /F2 15.0 Tf 1 0 0 1 58.00 760.00 Tm (2. Planning) Tj ET
+1.40 w 0.120 0.160 0.240 RG
+58.00 755.00 m 537.00 755.00 l S
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 736.00 Tm (The planning phase determines how, when, and with what resources the project will be) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 720.00 Tm (developed.) Tj ET
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 698.00 Tm (2.1 Project Objectives) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 680.00 Tm (* Automate resume submission and storage.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 663.00 Tm (* Reduce manual screening and sorting errors.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 646.00 Tm (* Calculate candidate skill match scores automatically.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 629.00 Tm (* Allow candidates to monitor application status.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 612.00 Tm (* Generate recruitment and shortlisting reports.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 595.00 Tm (* Provide secure role-based access.) Tj ET
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 570.00 Tm (2.2 Project Scope) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.0 Tf 1 0 0 1 58.00 552.00 Tm (Included:) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 536.00 Tm (* Candidate management & Recruiter management) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 520.00 Tm (* Job posting management) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 504.00 Tm (* Resume upload and validation) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 488.00 Tm (* Resume screening, shortlisting, and skill match calculation) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 472.00 Tm (* Application status tracking, reports, and login/authentication) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.0 Tf 1 0 0 1 58.00 450.00 Tm (Not Included in Initial Version:) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 434.00 Tm (* Automated video interviewing) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 418.00 Tm (* Background verification integration) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 402.00 Tm (* Payroll and onboarding management) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 386.00 Tm (* Third-party job board auto-sync) Tj ET
+0.070 0.090 0.150 rg
+BT /F6 11.0 Tf 1 0 0 1 58.00 366.00 Tm (These can be added in future versions.) Tj ET
+0.80 w 0.750 0.780 0.820 RG
+58.00 48.00 m 537.00 48.00 l S
+0.350 0.400 0.460 rg
+BT /F1 9.5 Tf 1 0 0 1 58.00 34.00 Tm (Resume Submission System -- SE PBL Report) Tj ET
+0.200 0.250 0.350 rg
+BT /F2 9.5 Tf 1 0 0 1 508.50 34.00 Tm (Page 3) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 5876 >>
+stream
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 760.00 Tm (2.3 Technology Selection) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 718.00 190.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.5 Tf 1 0 0 1 64.00 725.00 Tm (Component) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+248.00 718.00 289.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.5 Tf 1 0 0 1 254.00 725.00 Tm (Technology) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 694.00 190.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 701.00 Tm (Frontend) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+248.00 694.00 289.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 254.00 701.00 Tm (HTML, CSS, JavaScript) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 670.00 190.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 677.00 Tm (UI Framework) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+248.00 670.00 289.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 254.00 677.00 Tm (Bootstrap) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 646.00 190.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 653.00 Tm (Backend) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+248.00 646.00 289.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 254.00 653.00 Tm (Python Django / Flask) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 622.00 190.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 629.00 Tm (Database) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+248.00 622.00 289.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 254.00 629.00 Tm (MySQL) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 598.00 190.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 605.00 Tm (Development Tool) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+248.00 598.00 289.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 254.00 605.00 Tm (VS Code) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 574.00 190.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 581.00 Tm (Testing) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+248.00 574.00 289.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 254.00 581.00 Tm (Selenium / Postman) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 550.00 190.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 557.00 Tm (Version Control) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+248.00 550.00 289.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 254.00 557.00 Tm (Git / GitHub) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 526.00 190.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 533.00 Tm (Deployment) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+248.00 526.00 289.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 254.00 533.00 Tm (Cloud Server) Tj ET
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 502.00 Tm (2.4 Project Schedule) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 460.00 300.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.5 Tf 1 0 0 1 64.00 467.00 Tm (Activity) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+358.00 460.00 179.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.5 Tf 1 0 0 1 364.00 467.00 Tm (Duration) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 436.00 300.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 443.00 Tm (Communication & Requirements) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+358.00 436.00 179.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 364.00 443.00 Tm (1 Week) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 412.00 300.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 419.00 Tm (Planning) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+358.00 412.00 179.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 364.00 419.00 Tm (1 Week) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 388.00 300.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 395.00 Tm (Modeling & Design) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+358.00 388.00 179.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 364.00 395.00 Tm (1 Week) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 364.00 300.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 371.00 Tm (Construction) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+358.00 364.00 179.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 364.00 371.00 Tm (3 Weeks) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 340.00 300.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 347.00 Tm (Testing) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+358.00 340.00 179.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 364.00 347.00 Tm (1 Week) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 316.00 300.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 323.00 Tm (Deployment) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+358.00 316.00 179.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 364.00 323.00 Tm (1 Week) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 292.00 300.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 64.00 299.00 Tm (Total) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+358.00 292.00 179.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 364.00 299.00 Tm (8 Weeks) Tj ET
+0.80 w 0.750 0.780 0.820 RG
+58.00 48.00 m 537.00 48.00 l S
+0.350 0.400 0.460 rg
+BT /F1 9.5 Tf 1 0 0 1 58.00 34.00 Tm (Resume Submission System -- SE PBL Report) Tj ET
+0.200 0.250 0.350 rg
+BT /F2 9.5 Tf 1 0 0 1 508.50 34.00 Tm (Page 4) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Length 5649 >>
+stream
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 760.00 Tm (2.5 Risk Management) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 718.00 175.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.0 Tf 1 0 0 1 64.00 725.00 Tm (Risk) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+233.00 718.00 70.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.0 Tf 1 0 0 1 239.00 725.00 Tm (Impact) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+303.00 718.00 234.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.0 Tf 1 0 0 1 309.00 725.00 Tm (Mitigation) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 694.00 175.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 701.00 Tm (Resume file corruption / data loss) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+233.00 694.00 70.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 239.00 701.00 Tm (High) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+303.00 694.00 234.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 309.00 701.00 Tm (File validation and regular database backup) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 670.00 175.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 677.00 Tm (Unauthorized access) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+233.00 670.00 70.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 239.00 677.00 Tm (High) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+303.00 670.00 234.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 309.00 677.00 Tm (Authentication and role-based access) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 646.00 175.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 653.00 Tm (Duplicate or invalid submissions) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+233.00 646.00 70.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 239.00 653.00 Tm (Medium) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+303.00 646.00 234.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 309.00 653.00 Tm (Format checks and duplicate detection) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 622.00 175.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 629.00 Tm (Server failure) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+233.00 622.00 70.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 239.00 629.00 Tm (High) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+303.00 622.00 234.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 309.00 629.00 Tm (Backup server / cloud deployment) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 598.00 175.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 605.00 Tm (Requirement changes) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+233.00 598.00 70.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 239.00 605.00 Tm (Medium) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+303.00 598.00 234.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 309.00 605.00 Tm (Flexible system design) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 15.0 Tf 1 0 0 1 58.00 576.00 Tm (3. Modeling) Tj ET
+1.40 w 0.120 0.160 0.240 RG
+58.00 571.00 m 537.00 571.00 l S
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 552.00 Tm (The modeling phase converts requirements into system designs and UML models.) Tj ET
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 530.00 Tm (3.1 Use Case Model) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 11.0 Tf 1 0 0 1 58.00 512.00 Tm (Actors: Candidate, Recruiter, Hiring Manager / Placement Coordinator, Administrator) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 470.00 130.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.0 Tf 1 0 0 1 64.00 477.00 Tm (Actor) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+188.00 470.00 349.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.0 Tf 1 0 0 1 194.00 477.00 Tm (Use Cases) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 446.00 130.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 453.00 Tm (Candidate) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+188.00 446.00 349.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 194.00 453.00 Tm (Login, View Jobs, Upload Resume, Track Status) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 422.00 130.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 429.00 Tm (Recruiter) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+188.00 422.00 349.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 194.00 429.00 Tm (Login, View Resumes, Filter & Shortlist, Generate Reports) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 398.00 130.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 405.00 Tm (Hiring Manager) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+188.00 398.00 349.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 194.00 405.00 Tm (Login, Review Shortlisted Resumes, Approve / Reject) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 374.00 130.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 381.00 Tm (Administrator) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+188.00 374.00 349.00 24.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 194.00 381.00 Tm (Manage Candidates, Recruiters, Job Postings, Reports) Tj ET
+0.80 w 0.750 0.780 0.820 RG
+58.00 48.00 m 537.00 48.00 l S
+0.350 0.400 0.460 rg
+BT /F1 9.5 Tf 1 0 0 1 58.00 34.00 Tm (Resume Submission System -- SE PBL Report) Tj ET
+0.200 0.250 0.350 rg
+BT /F2 9.5 Tf 1 0 0 1 508.50 34.00 Tm (Page 5) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 22 0 R >>
+endobj
+24 0 obj
+<< /Length 7875 >>
+stream
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 760.00 Tm (Use Case Diagram) Tj ET
+0.980 0.990 1.000 rg
+1.60 w 0.120 0.160 0.240 RG
+165.00 310.00 265.00 390.00 re B
+0.070 0.090 0.150 rg
+BT /F4 12.0 Tf 1 0 0 1 221.32 682.00 Tm (Resume Submission System) Tj ET
+0.80 w 0.800 0.840 0.900 RG
+165.00 672.00 m 430.00 672.00 l S
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+353.64 646.00 m
+353.64 653.73 328.57 660.00 297.64 660.00 c
+266.71 660.00 241.64 653.73 241.64 646.00 c
+241.64 638.27 266.71 632.00 297.64 632.00 c
+328.57 632.00 353.64 638.27 353.64 646.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 287.01 642.50 Tm (Login) Tj ET
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+291.00 604.00 m
+291.00 611.73 265.93 618.00 235.00 618.00 c
+204.07 618.00 179.00 611.73 179.00 604.00 c
+179.00 596.27 204.07 590.00 235.00 590.00 c
+265.93 590.00 291.00 596.27 291.00 604.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 205.25 600.50 Tm (Update Profile) Tj ET
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+291.00 562.00 m
+291.00 569.73 265.93 576.00 235.00 576.00 c
+204.07 576.00 179.00 569.73 179.00 562.00 c
+179.00 554.27 204.07 548.00 235.00 548.00 c
+265.93 548.00 291.00 554.27 291.00 562.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 207.38 558.50 Tm (Upload Resume) Tj ET
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+291.00 520.00 m
+291.00 527.73 265.93 534.00 235.00 534.00 c
+204.07 534.00 179.00 527.73 179.00 520.00 c
+179.00 512.27 204.07 506.00 235.00 506.00 c
+265.93 506.00 291.00 512.27 291.00 520.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 209.50 516.50 Tm (Track Status) Tj ET
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+416.00 604.00 m
+416.00 611.73 390.93 618.00 360.00 618.00 c
+329.07 618.00 304.00 611.73 304.00 604.00 c
+304.00 596.27 329.07 590.00 360.00 590.00 c
+390.93 590.00 416.00 596.27 416.00 604.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 326.00 600.50 Tm (Post Job Opening) Tj ET
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+416.00 562.00 m
+416.00 569.73 390.93 576.00 360.00 576.00 c
+329.07 576.00 304.00 569.73 304.00 562.00 c
+304.00 554.27 329.07 548.00 360.00 548.00 c
+390.93 548.00 416.00 554.27 416.00 562.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 330.25 558.50 Tm (Filter Resumes) Tj ET
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+416.00 520.00 m
+416.00 527.73 390.93 534.00 360.00 534.00 c
+329.07 534.00 304.00 527.73 304.00 520.00 c
+304.00 512.27 329.07 506.00 360.00 506.00 c
+390.93 506.00 416.00 512.27 416.00 520.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 319.62 516.50 Tm (Shortlist Candidate) Tj ET
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+291.00 456.00 m
+291.00 463.73 265.93 470.00 235.00 470.00 c
+204.07 470.00 179.00 463.73 179.00 456.00 c
+179.00 448.27 204.07 442.00 235.00 442.00 c
+265.93 442.00 291.00 448.27 291.00 456.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 196.75 452.50 Tm (Verify Eligibility) Tj ET
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+291.00 414.00 m
+291.00 421.73 265.93 428.00 235.00 428.00 c
+204.07 428.00 179.00 421.73 179.00 414.00 c
+179.00 406.27 204.07 400.00 235.00 400.00 c
+265.93 400.00 291.00 406.27 291.00 414.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 201.00 410.50 Tm (Generate Reports) Tj ET
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+416.00 456.00 m
+416.00 463.73 390.93 470.00 360.00 470.00 c
+329.07 470.00 304.00 463.73 304.00 456.00 c
+304.00 448.27 329.07 442.00 360.00 442.00 c
+390.93 442.00 416.00 448.27 416.00 456.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 334.50 452.50 Tm (Manage Users) Tj ET
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+416.00 414.00 m
+416.00 421.73 390.93 428.00 360.00 428.00 c
+329.07 428.00 304.00 421.73 304.00 414.00 c
+304.00 406.27 329.07 400.00 360.00 400.00 c
+390.93 400.00 416.00 406.27 416.00 414.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 317.50 410.50 Tm (Configure File Rules) Tj ET
+1.000 1.000 1.000 rg
+1.10 w 0.150 0.200 0.300 RG
+416.00 372.00 m
+416.00 379.73 390.93 386.00 360.00 386.00 c
+329.07 386.00 304.00 379.73 304.00 372.00 c
+304.00 364.27 329.07 358.00 360.00 358.00 c
+390.93 358.00 416.00 364.27 416.00 372.00 c
+B
+0.070 0.090 0.150 rg
+BT /F3 8.5 Tf 1 0 0 1 332.38 368.50 Tm (System Backup) Tj ET
+1.000 1.000 1.000 rg
+1.50 w 0.100 0.150 0.250 RG
+105.00 610.00 m
+105.00 615.52 100.52 620.00 95.00 620.00 c
+89.48 620.00 85.00 615.52 85.00 610.00 c
+85.00 604.48 89.48 600.00 95.00 600.00 c
+100.52 600.00 105.00 604.48 105.00 610.00 c
+B
+1.50 w 0.200 0.250 0.330 RG
+95.00 600.00 m 95.00 574.00 l S
+1.50 w 0.200 0.250 0.330 RG
+79.00 591.00 m 111.00 591.00 l S
+1.50 w 0.200 0.250 0.330 RG
+95.00 574.00 m 82.00 555.00 l S
+1.50 w 0.200 0.250 0.330 RG
+95.00 574.00 m 108.00 555.00 l S
+0.070 0.090 0.150 rg
+BT /F4 10.5 Tf 1 0 0 1 69.96 540.00 Tm (Candidate) Tj ET
+1.000 1.000 1.000 rg
+1.50 w 0.100 0.150 0.250 RG
+105.00 445.00 m
+105.00 450.52 100.52 455.00 95.00 455.00 c
+89.48 455.00 85.00 450.52 85.00 445.00 c
+85.00 439.48 89.48 435.00 95.00 435.00 c
+100.52 435.00 105.00 439.48 105.00 445.00 c
+B
+1.50 w 0.200 0.250 0.330 RG
+95.00 435.00 m 95.00 409.00 l S
+1.50 w 0.200 0.250 0.330 RG
+79.00 426.00 m 111.00 426.00 l S
+1.50 w 0.200 0.250 0.330 RG
+95.00 409.00 m 82.00 390.00 l S
+1.50 w 0.200 0.250 0.330 RG
+95.00 409.00 m 108.00 390.00 l S
+0.070 0.090 0.150 rg
+BT /F4 10.5 Tf 1 0 0 1 69.96 375.00 Tm (Placement) Tj ET
+0.070 0.090 0.150 rg
+BT /F4 10.5 Tf 1 0 0 1 64.39 363.00 Tm (Coordinator) Tj ET
+1.000 1.000 1.000 rg
+1.50 w 0.100 0.150 0.250 RG
+510.00 610.00 m
+510.00 615.52 505.52 620.00 500.00 620.00 c
+494.48 620.00 490.00 615.52 490.00 610.00 c
+490.00 604.48 494.48 600.00 500.00 600.00 c
+505.52 600.00 510.00 604.48 510.00 610.00 c
+B
+1.50 w 0.200 0.250 0.330 RG
+500.00 600.00 m 500.00 574.00 l S
+1.50 w 0.200 0.250 0.330 RG
+484.00 591.00 m 516.00 591.00 l S
+1.50 w 0.200 0.250 0.330 RG
+500.00 574.00 m 487.00 555.00 l S
+1.50 w 0.200 0.250 0.330 RG
+500.00 574.00 m 513.00 555.00 l S
+0.070 0.090 0.150 rg
+BT /F4 10.5 Tf 1 0 0 1 474.96 540.00 Tm (Recruiter) Tj ET
+1.000 1.000 1.000 rg
+1.50 w 0.100 0.150 0.250 RG
+510.00 445.00 m
+510.00 450.52 505.52 455.00 500.00 455.00 c
+494.48 455.00 490.00 450.52 490.00 445.00 c
+490.00 439.48 494.48 435.00 500.00 435.00 c
+505.52 435.00 510.00 439.48 510.00 445.00 c
+B
+1.50 w 0.200 0.250 0.330 RG
+500.00 435.00 m 500.00 409.00 l S
+1.50 w 0.200 0.250 0.330 RG
+484.00 426.00 m 516.00 426.00 l S
+1.50 w 0.200 0.250 0.330 RG
+500.00 409.00 m 487.00 390.00 l S
+1.50 w 0.200 0.250 0.330 RG
+500.00 409.00 m 513.00 390.00 l S
+0.070 0.090 0.150 rg
+BT /F4 10.5 Tf 1 0 0 1 463.83 375.00 Tm (Administrator) Tj ET
+0.90 w 0.250 0.300 0.400 RG
+112.00 592.00 m 241.64 646.00 l S
+0.90 w 0.250 0.300 0.400 RG
+112.00 590.00 m 179.00 604.00 l S
+0.90 w 0.250 0.300 0.400 RG
+112.00 586.00 m 179.00 562.00 l S
+0.90 w 0.250 0.300 0.400 RG
+112.00 580.00 m 179.00 520.00 l S
+0.90 w 0.250 0.300 0.400 RG
+112.00 430.00 m 179.00 600.00 l S
+0.90 w 0.250 0.300 0.400 RG
+112.00 426.00 m 179.00 456.00 l S
+0.90 w 0.250 0.300 0.400 RG
+112.00 422.00 m 179.00 414.00 l S
+0.90 w 0.250 0.300 0.400 RG
+483.00 592.00 m 353.64 646.00 l S
+0.90 w 0.250 0.300 0.400 RG
+483.00 590.00 m 416.00 604.00 l S
+0.90 w 0.250 0.300 0.400 RG
+483.00 586.00 m 416.00 562.00 l S
+0.90 w 0.250 0.300 0.400 RG
+483.00 580.00 m 416.00 520.00 l S
+0.90 w 0.250 0.300 0.400 RG
+483.00 430.00 m 416.00 600.00 l S
+0.90 w 0.250 0.300 0.400 RG
+483.00 426.00 m 416.00 456.00 l S
+0.90 w 0.250 0.300 0.400 RG
+483.00 422.00 m 416.00 414.00 l S
+0.90 w 0.250 0.300 0.400 RG
+483.00 418.00 m 416.00 372.00 l S
+0.070 0.090 0.150 rg
+BT /F2 11.5 Tf 1 0 0 1 114.79 275.00 Tm (Figure 3.1: UML Use Case Diagram -- Resume Submission System) Tj ET
+0.80 w 0.750 0.780 0.820 RG
+58.00 48.00 m 537.00 48.00 l S
+0.350 0.400 0.460 rg
+BT /F1 9.5 Tf 1 0 0 1 58.00 34.00 Tm (Resume Submission System -- SE PBL Report) Tj ET
+0.200 0.250 0.350 rg
+BT /F2 9.5 Tf 1 0 0 1 508.50 34.00 Tm (Page 6) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 2542 >>
+stream
+0.060 0.090 0.160 rg
+BT /F2 15.0 Tf 1 0 0 1 58.00 760.00 Tm (4. Construction) Tj ET
+1.40 w 0.120 0.160 0.240 RG
+58.00 755.00 m 537.00 755.00 l S
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 736.00 Tm (Construction includes coding, database implementation, integration, and testing.) Tj ET
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 714.00 Tm (4.1 Development Modules) Tj ET
+0.960 0.970 0.990 rg
+1.00 w 0.750 0.800 0.860 RG
+58.00 531.00 479.00 165.00 re B
+0.070 0.090 0.150 rg
+BT /F5 10.5 Tf 1 0 0 1 76.00 678.00 Tm (Resume Submission System) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 10.5 Tf 1 0 0 1 76.00 663.00 Tm (|) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 10.5 Tf 1 0 0 1 76.00 648.00 Tm (|-- Login & Authentication) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 10.5 Tf 1 0 0 1 76.00 633.00 Tm (|-- Candidate Management) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 10.5 Tf 1 0 0 1 76.00 618.00 Tm (|-- Recruiter Management) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 10.5 Tf 1 0 0 1 76.00 603.00 Tm (|-- Job Posting Management) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 10.5 Tf 1 0 0 1 76.00 588.00 Tm (|-- Resume Upload & Validation) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 10.5 Tf 1 0 0 1 76.00 573.00 Tm (|-- Resume Screening & Shortlisting) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 10.5 Tf 1 0 0 1 76.00 558.00 Tm (|-- Skill Match Calculation) Tj ET
+0.070 0.090 0.150 rg
+BT /F5 10.5 Tf 1 0 0 1 76.00 543.00 Tm (`-- Report Generation) Tj ET
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 512.00 Tm (4.2 Resume Submission Process) Tj ET
+0.950 0.970 1.000 rg
+1.00 w 0.250 0.350 0.600 RG
+78.00 466.00 439.00 28.00 re B
+0.080 0.140 0.300 rg
+BT /F4 10.0 Tf 1 0 0 1 125.39 476.00 Tm (Candidate Login  ->  Candidate Dashboard  ->  Browse Job Openings) Tj ET
+0.150 0.350 0.850 rg
+BT /F4 11.0 Tf 1 0 0 1 294.72 453.00 Tm (v) Tj ET
+0.950 0.970 1.000 rg
+1.00 w 0.250 0.350 0.600 RG
+78.00 420.00 439.00 28.00 re B
+0.080 0.140 0.300 rg
+BT /F4 10.0 Tf 1 0 0 1 98.89 430.00 Tm (Select Job Position  ->  Fill Profile Details  ->  Upload Resume \(PDF/DOCX\)) Tj ET
+0.150 0.350 0.850 rg
+BT /F4 11.0 Tf 1 0 0 1 294.72 407.00 Tm (v) Tj ET
+0.950 0.970 1.000 rg
+1.00 w 0.250 0.350 0.600 RG
+78.00 374.00 439.00 28.00 re B
+0.080 0.140 0.300 rg
+BT /F4 10.0 Tf 1 0 0 1 93.59 384.00 Tm (Validate File & Details  ->  Submit Application  ->  Store Resume in Database) Tj ET
+0.80 w 0.750 0.780 0.820 RG
+58.00 48.00 m 537.00 48.00 l S
+0.350 0.400 0.460 rg
+BT /F1 9.5 Tf 1 0 0 1 58.00 34.00 Tm (Resume Submission System -- SE PBL Report) Tj ET
+0.200 0.250 0.350 rg
+BT /F2 9.5 Tf 1 0 0 1 508.50 34.00 Tm (Page 7) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 26 0 R >>
+endobj
+28 0 obj
+<< /Length 7092 >>
+stream
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 760.00 Tm (4.3 Resume Match Score Calculation) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 742.00 Tm (The system calculates:) Tj ET
+0.960 0.970 0.990 rg
+1.00 w 0.700 0.750 0.820 RG
+58.00 672.00 479.00 54.00 re B
+0.070 0.090 0.150 rg
+BT /F2 12.0 Tf 1 0 0 1 130.00 695.00 Tm (Match Percentage  =) Tj ET
+0.070 0.090 0.150 rg
+BT /F6 11.0 Tf 1 0 0 1 279.19 706.00 Tm (Matched Skills) Tj ET
+1.20 w 0.200 0.250 0.330 RG
+258.00 699.00 m 382.00 699.00 l S
+0.070 0.090 0.150 rg
+BT /F6 11.0 Tf 1 0 0 1 258.78 684.00 Tm (Total Required Skills) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 12.0 Tf 1 0 0 1 392.00 695.00 Tm (x  100) Tj ET
+0.960 0.980 1.000 rg
+1.20 w 0.150 0.350 0.800 RG
+58.00 592.00 479.00 62.00 re B
+0.070 0.090 0.150 rg
+BT /F2 11.0 Tf 1 0 0 1 72.00 636.00 Tm (Sample Display Output:) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 10.5 Tf 1 0 0 1 72.00 619.00 Tm (Candidate: ABC   |   Job Role: Software Engineer   |   Required Skills: 10) Tj ET
+0.070 0.090 0.150 rg
+BT /F2 10.5 Tf 1 0 0 1 72.00 603.00 Tm (Matched Skills: 8   |   Missing Skills: 2   |   Match Score: 80%   |   Status: Shortlisted) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 15.0 Tf 1 0 0 1 58.00 568.00 Tm (5. Testing) Tj ET
+1.40 w 0.120 0.160 0.240 RG
+58.00 563.00 m 537.00 563.00 l S
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 544.00 Tm (5.1 Sample Test Cases) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 504.00 58.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.0 Tf 1 0 0 1 64.00 511.00 Tm (Test ID) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+116.00 504.00 226.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.0 Tf 1 0 0 1 122.00 511.00 Tm (Test Case) Tj ET
+0.920 0.940 0.970 rg
+0.70 w 0.600 0.640 0.700 RG
+342.00 504.00 195.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F2 10.0 Tf 1 0 0 1 348.00 511.00 Tm (Expected Result) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 482.00 58.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 489.00 Tm (TC01) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+116.00 482.00 226.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 122.00 489.00 Tm (Enter valid username/password) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+342.00 482.00 195.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 348.00 489.00 Tm (Login successful) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 460.00 58.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 467.00 Tm (TC02) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+116.00 460.00 226.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 122.00 467.00 Tm (Enter invalid password) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+342.00 460.00 195.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 348.00 467.00 Tm (Error message) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 438.00 58.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 445.00 Tm (TC03) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+116.00 438.00 226.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 122.00 445.00 Tm (Register candidate) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+342.00 438.00 195.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 348.00 445.00 Tm (Candidate added) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 416.00 58.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 423.00 Tm (TC04) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+116.00 416.00 226.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 122.00 423.00 Tm (Select job opening) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+342.00 416.00 195.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 348.00 423.00 Tm (Job details displayed) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 394.00 58.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 401.00 Tm (TC05) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+116.00 394.00 226.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 122.00 401.00 Tm (Upload valid resume \(PDF/DOCX\)) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+342.00 394.00 195.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 348.00 401.00 Tm (Resume uploaded and saved) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 372.00 58.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 379.00 Tm (TC06) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+116.00 372.00 226.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 122.00 379.00 Tm (Update uploaded resume) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+342.00 372.00 195.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 348.00 379.00 Tm (Resume record updated) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 350.00 58.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 357.00 Tm (TC07) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+116.00 350.00 226.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 122.00 357.00 Tm (Calculate skill match score) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+342.00 350.00 195.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 348.00 357.00 Tm (Correct percentage displayed) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 328.00 58.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 335.00 Tm (TC08) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+116.00 328.00 226.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 122.00 335.00 Tm (Generate recruitment report) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+342.00 328.00 195.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 348.00 335.00 Tm (Report displayed) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 306.00 58.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 313.00 Tm (TC09) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+116.00 306.00 226.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 122.00 313.00 Tm (Candidate views application status) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+342.00 306.00 195.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 348.00 313.00 Tm (Correct status displayed) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+58.00 284.00 58.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 64.00 291.00 Tm (TC10) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+116.00 284.00 226.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 122.00 291.00 Tm (Unauthorized user accesses page) Tj ET
+1.000 1.000 1.000 rg
+0.70 w 0.600 0.640 0.700 RG
+342.00 284.00 195.00 22.00 re B
+0.070 0.090 0.150 rg
+BT /F1 10.0 Tf 1 0 0 1 348.00 291.00 Tm (Access denied) Tj ET
+0.80 w 0.750 0.780 0.820 RG
+58.00 48.00 m 537.00 48.00 l S
+0.350 0.400 0.460 rg
+BT /F1 9.5 Tf 1 0 0 1 58.00 34.00 Tm (Resume Submission System -- SE PBL Report) Tj ET
+0.200 0.250 0.350 rg
+BT /F2 9.5 Tf 1 0 0 1 508.50 34.00 Tm (Page 8) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 28 0 R >>
+endobj
+30 0 obj
+<< /Length 2220 >>
+stream
+0.060 0.090 0.160 rg
+BT /F2 15.0 Tf 1 0 0 1 58.00 760.00 Tm (6. Deployment) Tj ET
+1.40 w 0.120 0.160 0.240 RG
+58.00 755.00 m 537.00 755.00 l S
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 736.00 Tm (Deployment makes the completed system available to actual users.) Tj ET
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 714.00 Tm (6.1 Deployment Steps) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 696.00 Tm (1. Complete application development.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 676.00 Tm (2. Complete system testing.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 656.00 Tm (3. Create the production database.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 636.00 Tm (4. Configure the web/application server.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 616.00 Tm (5. Upload the application.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 596.00 Tm (6. Connect the application to the database.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 576.00 Tm (7. Configure user authentication.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 556.00 Tm (8. Configure administrator account.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 536.00 Tm (9. Add job postings, recruiters, departments, and candidate categories.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 516.00 Tm (10. Enable HTTPS and appropriate access controls.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 496.00 Tm (11. Perform final acceptance testing.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 476.00 Tm (12. Train recruiters, hiring managers, and administrators.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 456.00 Tm (13. Launch the system.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 436.00 Tm (14. Monitor system performance.) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 72.00 416.00 Tm (15. Schedule regular database backups.) Tj ET
+0.80 w 0.750 0.780 0.820 RG
+58.00 48.00 m 537.00 48.00 l S
+0.350 0.400 0.460 rg
+BT /F1 9.5 Tf 1 0 0 1 58.00 34.00 Tm (Resume Submission System -- SE PBL Report) Tj ET
+0.200 0.250 0.350 rg
+BT /F2 9.5 Tf 1 0 0 1 508.50 34.00 Tm (Page 9) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 30 0 R >>
+endobj
+32 0 obj
+<< /Length 1282 >>
+stream
+0.120 0.160 0.240 rg
+BT /F2 12.5 Tf 1 0 0 1 58.00 760.00 Tm (6.2 Final Outcome) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 58.00 742.00 Tm (The Resume Submission System provides an end-to-end software solution in which:) Tj ET
+0.960 0.980 1.000 rg
+1.20 w 0.150 0.350 0.800 RG
+58.00 606.00 479.00 108.00 re B
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 74.00 692.00 Tm (Communication identifies stakeholder needs ->) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 74.00 676.00 Tm (Planning defines scope, resources, schedule, and risks ->) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 74.00 660.00 Tm (Modeling creates UML, database, and system designs ->) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 74.00 644.00 Tm (Construction develops and tests the application ->) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 74.00 628.00 Tm (Deployment installs and releases the system for candidates, recruiters,) Tj ET
+0.070 0.090 0.150 rg
+BT /F1 11.0 Tf 1 0 0 1 74.00 612.00 Tm (hiring managers, and administrators.) Tj ET
+0.80 w 0.750 0.780 0.820 RG
+58.00 48.00 m 537.00 48.00 l S
+0.350 0.400 0.460 rg
+BT /F1 9.5 Tf 1 0 0 1 58.00 34.00 Tm (Resume Submission System -- SE PBL Report) Tj ET
+0.200 0.250 0.350 rg
+BT /F2 9.5 Tf 1 0 0 1 503.75 34.00 Tm (Page 10) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R /F5 5 0 R /F6 6 0 R >> >> /Contents 32 0 R >>
+endobj
+34 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+xref
+0 35
+0000000000 65535 f 
+0000000009 00000 n 
+0000000081 00000 n 
+0000000152 00000 n 
+0000000222 00000 n 
+0000000297 00000 n 
+0000000365 00000 n 
+0000000438 00000 n 
+0000000580 00000 n 
+0000003400 00000 n 
+0000003582 00000 n 
+0000005555 00000 n 
+0000005739 00000 n 
+0000010114 00000 n 
+0000010298 00000 n 
+0000013778 00000 n 
+0000013962 00000 n 
+0000016970 00000 n 
+0000017154 00000 n 
+0000019950 00000 n 
+0000020134 00000 n 
+0000026063 00000 n 
+0000026247 00000 n 
+0000031949 00000 n 
+0000032133 00000 n 
+0000040061 00000 n 
+0000040245 00000 n 
+0000042840 00000 n 
+0000043024 00000 n 
+0000050169 00000 n 
+0000050353 00000 n 
+0000052626 00000 n 
+0000052810 00000 n 
+0000054145 00000 n 
+0000054329 00000 n 
+trailer
+<< /Size 35 /Root 34 0 R >>
+startxref
+54379
+%%EOF
