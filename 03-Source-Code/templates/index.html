@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Open Positions — Resume Submission System{% endblock %}
+{% block content %}
+<div class="p-4 mb-4 bg-white rounded-3 shadow-sm border">
+  <h1 class="h3 fw-bold text-primary">Digital Resume Submission &amp; Skill Screening</h1>
+  <p class="text-muted mb-0">Browse active openings, upload your PDF/DOCX resume, and track your automated skill match score in real time.</p>
+</div>
+<div class="row g-3">
+  {% for job in jobs %}
+  <div class="col-md-6">
+    <div class="card h-100 shadow-sm">
+      <div class="card-body">
+        <span class="badge bg-secondary mb-2">{{ job.department }}</span>
+        <h5 class="card-title">{{ job.title }}</h5>
+        <p class="card-text small text-muted">{{ job.description }}</p>
+        <p class="small mb-0"><strong>Required Skills:</strong> {{ job.required_skills }}</p>
+      </div>
+    </div>
+  </div>
+  {% else %}
+  <div class="col-12"><div class="alert alert-info">No active job openings published yet.</div></div>
+  {% endfor %}
+</div>
+{% endblock %}

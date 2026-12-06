@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Candidate Dashboard{% endblock %}
+{% block content %}
+<h2 class="h4 fw-bold mb-3">Candidate Dashboard</h2>
+{% if message %}<div class="alert alert-success">{{ message }}</div>{% endif %}
+{% if error %}<div class="alert alert-danger">{{ error }}</div>{% endif %}
+
+<div class="card shadow-sm mb-4">
+  <div class="card-body">
+    <h5 class="card-title">Upload / Update Resume</h5>
+    <form method="POST" enctype="multipart/form-data" class="row g-3">
+      <div class="col-md-4">
+        <label class="form-label">Job Opening</label>
+        <select name="job_id" class="form-select" required>
+          {% for job in jobs %}
+            <option value="{{ job.id }}">{{ job.title }} ({{ job.department }})</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">Your Skills (comma-separated)</label>
+        <input type="text" name="skills" class="form-control" placeholder="Python, Flask, MySQL, Git" required>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">Resume File (PDF / DOCX)</label>
+        <input type="file" name="resume" accept=".pdf,.docx" class="form-control" required>
+      </div>
+      <div class="col-12">
+        <button type="submit" class="btn btn-primary">Submit Application</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h5 class="card-title">My Applications</h5>
+    <table class="table table-striped align-middle">
+      <thead><tr><th>Job Role</th><th>File</th><th>Match Score</th><th>Status</th></tr></thead>
+      <tbody>
+        {% for app in applications %}
+        <tr>
+          <td>{{ app.job_title }}</td>
+          <td>{{ app.file_name }}</td>
+          <td><strong>{{ app.match_percentage }}%</strong></td>
+          <td><span class="badge bg-info text-dark">{{ app.status }}</span></td>
+        </tr>
+        {% else %}
+        <tr><td colspan="4" class="text-muted text-center">No applications submitted yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

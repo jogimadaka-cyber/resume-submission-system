@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Recruiter Dashboard{% endblock %}
+{% block content %}
+<h2 class="h4 fw-bold mb-3">Recruiter &amp; Hiring Summary</h2>
+<div class="row g-3 mb-4">
+  <div class="col-md-3"><div class="card p-3 shadow-sm"><div class="text-muted small">Total Applications</div><div class="h3 mb-0">{{ report.total_applications }}</div></div></div>
+  <div class="col-md-3"><div class="card p-3 shadow-sm"><div class="text-muted small">Shortlisted</div><div class="h3 mb-0 text-success">{{ report.shortlisted_count }}</div></div></div>
+  <div class="col-md-3"><div class="card p-3 shadow-sm"><div class="text-muted small">Approved</div><div class="h3 mb-0 text-primary">{{ report.approved_count }}</div></div></div>
+  <div class="col-md-3"><div class="card p-3 shadow-sm"><div class="text-muted small">Avg Match Score</div><div class="h3 mb-0">{{ report.average_match_percentage }}%</div></div></div>
+</div>
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h5 class="card-title">Job Openings</h5>
+    <ul class="list-group list-group-flush">
+      {% for job in jobs %}
+      <li class="list-group-item d-flex justify-content-between">
+        <span><strong>{{ job.title }}</strong> &mdash; {{ job.department }}</span>
+        <span class="text-muted small">{{ job.required_skills }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+{% endblock %}
