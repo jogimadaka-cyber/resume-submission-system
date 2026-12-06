@@ -1,0 +1,109 @@
+openapi: 3.0.3
+info:
+  title: Resume Submission System API
+  version: 1.0.0
+  description: REST APIs for candidate resume upload, skill match scoring, screening, and recruitment reporting.
+servers:
+  - url: http://localhost:5000/api
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        "200":
+          description: Service healthy
+  /auth/register:
+    post:
+      summary: Register a new user
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [full_name, email, password]
+              properties:
+                full_name: { type: string }
+                email: { type: string, format: email }
+                password: { type: string }
+                role: { type: string, enum: [candidate, recruiter, hiring_manager, admin] }
+      responses:
+        "201":
+          description: User created
+  /auth/login:
+    post:
+      summary: Authenticate user
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password]
+              properties:
+                email: { type: string }
+                password: { type: string }
+      responses:
+        "200":
+          description: Login successful
+        "401":
+          description: Invalid credentials
+  /jobs:
+    get:
+      summary: List active job openings
+      responses:
+        "200":
+          description: Job openings array
+    post:
+      summary: Create a job opening
+      responses:
+        "201":
+          description: Job created
+  /resumes/upload:
+    post:
+      summary: Upload or update candidate resume (PDF/DOCX)
+      responses:
+        "201":
+          description: Resume uploaded and scored
+  /resumes/match-score:
+    post:
+      summary: Compute skill match percentage
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                candidate_skills:
+                  type: array
+                  items: { type: string }
+                required_skills:
+                  type: array
+                  items: { type: string }
+      responses:
+        "200":
+          description: Match score calculation result
+  /applications:
+    get:
+      summary: List applications for logged-in candidate
+      responses:
+        "200":
+          description: Candidate application list
+  /applications/{resume_id}/status:
+    patch:
+      summary: Update application status
+      parameters:
+        - name: resume_id
+          in: path
+          required: true
+          schema: { type: integer }
+      responses:
+        "200":
+          description: Application status updated
+  /reports/recruitment:
+    get:
+      summary: Generate recruitment summary report
+      responses:
+        "200":
+          description: Recruitment summary metrics

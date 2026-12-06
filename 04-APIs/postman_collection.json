@@ -1,0 +1,58 @@
+{
+  "info": {
+    "name": "Resume Submission System API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/health"
+      }
+    },
+    {
+      "name": "Register Candidate",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"full_name\": \"Konda Mukesh Reddy\",\n  \"email\": \"mukesh@vvitu.ac.in\",\n  \"password\": \"Mukesh@123\",\n  \"role\": \"candidate\"\n}"
+        },
+        "url": "http://localhost:5000/api/auth/register"
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"mukesh@vvitu.ac.in\",\n  \"password\": \"Mukesh@123\"\n}"
+        },
+        "url": "http://localhost:5000/api/auth/login"
+      }
+    },
+    {
+      "name": "Calculate Match Score",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"candidate_skills\": [\"Python\", \"Flask\", \"MySQL\", \"HTML\", \"CSS\", \"JavaScript\", \"Bootstrap\", \"Git\"],\n  \"required_skills\": [\"Python\", \"Flask\", \"MySQL\", \"HTML\", \"CSS\", \"JavaScript\", \"Bootstrap\", \"Git\", \"REST API\", \"Testing\"]\n}"
+        },
+        "url": "http://localhost:5000/api/resumes/match-score"
+      }
+    },
+    {
+      "name": "Get Recruitment Report",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/reports/recruitment"
+      }
+    }
+  ]
+}
